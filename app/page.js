@@ -21,9 +21,13 @@ export default function Portfolio() {
               >
                 Contact Me
               </a>
-<p className="text-gray-400 mt-4">
+<a 
+  href="https://mail.google.com/mail/?view=cm&to=anniecynthia134@gmail.com"
+  target="_blank"
+  className="text-gray-400 mt-4 hover:text-white transition"
+>
   anniecynthia134@gmail.com
-</p>
+</a>
               <a
                 href="https://www.linkedin.com/in/annie-cynthia-b-aa6516285"
                 target="_blank"
